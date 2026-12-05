@@ -43,8 +43,6 @@ const deletedUser = await Facet.delete('User', { id: 1 });
 
 ### Listen to events emitted by the Facet class:
 
-GitHub Copilot: Sure! Here's an updated version of the README.md file that includes information about the `EventEmitter` class:
-
 ```typescript
 // Listen to the create event
 Facet.emitter.on('create', (model: string, data: any) => {
